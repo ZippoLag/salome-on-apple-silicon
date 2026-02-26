@@ -31,7 +31,7 @@ Salome's download server blocks automated downloads, so you need to get it manua
 **3. These three files** (from this repo) in the same folder as `salome.tar.gz`:
 ```
 your-folder/
-├── Dockerfile.salome
+├── Dockerfile
 ├── salome-build.sh
 ├── salome-run.sh
 └── salome.tar.gz       ← you provide this

@@ -2,7 +2,7 @@
 # ─────────────────────────────────────────────────────────────────────────────
 # salome-build.sh  –  Build the Salome-only Docker image.
 #
-# Run once. Re-run any time you change Dockerfile.salome or want a different
+# Run once. Re-run any time you change Dockerfile or want a different
 # version of Salome (just swap the salome.tar.gz file and rebuild).
 #
 # Usage:  ./salome-build.sh
@@ -11,12 +11,12 @@ set -e
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 IMAGE="salome:latest"
-DOCKERFILE="${SCRIPT_DIR}/Dockerfile.salome"
+DOCKERFILE="${SCRIPT_DIR}/Dockerfile"
 
 echo "==> Build context: ${SCRIPT_DIR}"
 
 if [ ! -f "${DOCKERFILE}" ]; then
-    echo "ERROR: Dockerfile.salome not found in ${SCRIPT_DIR}"
+    echo "ERROR: Dockerfile not found in ${SCRIPT_DIR}"
     exit 1
 fi
 
